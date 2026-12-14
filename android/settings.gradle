@@ -1,0 +1,22 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        // 聚合平台及广告联盟 SDK Maven 镜像源库
+        maven { url 'https://artifact.bytedance.com/repository/pangle/' } // 穿山甲
+        maven { url 'https://maven.admobile.top/repository/maven-releases/' } // 风车聚合
+        maven { url 'https://sec-cdn.sigmob.cn/repository/' } // Sigmob ToBid
+        maven { url 'https://artifact.bytedance.com/repository/Volcengine/' } // Volcengine
+    }
+}
+
+rootProject.name = "LookAppClient"
+include ':app'

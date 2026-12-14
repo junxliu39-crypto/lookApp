@@ -1,0 +1,35 @@
+R_DEF: Internal format may change without notice
+local
+id bottom_navigation
+id btn_bind_inviter
+id btn_double_coins
+id btn_puzzle_auto_win
+id btn_puzzle_back
+id btn_puzzle_reset
+id btn_sign_in
+id btn_start_puzzle
+id btn_tab_drama
+id btn_tab_mine
+id btn_tab_tasks
+id drama_container
+id et_invite_code
+id fragment_container
+id gv_puzzle_board
+id layout_bind_inviter
+id tv_cash_balance
+id tv_coin_balance
+id tv_disciples_list
+id tv_disciples_summary
+id tv_inviter_status
+id tv_mine_title
+id tv_my_invite_code
+id tv_splash_logo
+id tv_user_phone
+id tv_wallet_balance
+layout activity_main
+layout activity_splash
+layout fragment_mine
+layout fragment_playlet
+layout fragment_puzzle
+layout fragment_redpacket
+string app_name

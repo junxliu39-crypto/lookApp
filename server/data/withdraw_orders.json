@@ -1,0 +1,32 @@
+[
+  {
+    "order_no": "WD17834073376991",
+    "user_id": 1,
+    "amount": 0.3,
+    "pay_channel": "WXPAY",
+    "pay_account": "openid_wechat_test_payout_account",
+    "status": 2,
+    "risk_level": "PASS",
+    "created_at": "2026-07-07T06:55:37.699Z"
+  },
+  {
+    "order_no": "WD17834073506181",
+    "user_id": 1,
+    "amount": 0.3,
+    "pay_channel": "WXPAY",
+    "pay_account": "openid_wechat_test_payout_account",
+    "status": 2,
+    "risk_level": "PASS",
+    "created_at": "2026-07-07T06:55:50.618Z"
+  },
+  {
+    "order_no": "WD17834073506221",
+    "user_id": 1,
+    "amount": 10,
+    "pay_channel": "ALIPAY",
+    "pay_account": "alipay_test_manual@qq.com",
+    "status": 2,
+    "risk_level": "PASS",
+    "created_at": "2026-07-07T06:55:50.622Z"
+  }
+]

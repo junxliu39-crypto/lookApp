@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-merged_res-38:\\layout_fragment_playlet.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_playlet.xml"
+    },
+    {
+        "merged": "com.example.advertisinglibrary.app-merged_res-38:/layout_fragment_playlet.xml.flat",
+        "source": "com.example.advertisinglibrary.app-main-40:/layout/fragment_playlet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-merged_res-38:\\layout_fragment_mine.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_mine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-merged_res-38:\\layout_fragment_redpacket.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_redpacket.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-merged_res-38:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-merged_res-38:\\layout_fragment_puzzle.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_puzzle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-merged_res-38:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\activity_splash.xml"
+    }
+]

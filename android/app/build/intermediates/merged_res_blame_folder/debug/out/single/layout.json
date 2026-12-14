@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.example.advertisinglibrary.app-mergeDebugResources-37:/layout/fragment_playlet.xml",
+        "source": "com.example.advertisinglibrary.app-main-40:/layout/fragment_playlet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-mergeDebugResources-37:\\layout\\fragment_puzzle.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_puzzle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-mergeDebugResources-37:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-mergeDebugResources-37:\\layout\\fragment_playlet.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_playlet.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-mergeDebugResources-37:\\layout\\fragment_mine.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_mine.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-mergeDebugResources-37:\\layout\\fragment_redpacket.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\fragment_redpacket.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-mergeDebugResources-37:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.2\\com.example.advertisinglibrary.app-main-40:\\layout\\activity_splash.xml"
+    }
+]

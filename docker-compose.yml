@@ -1,0 +1,59 @@
+version: '3.8'
+
+services:
+  # 1. MySQL 数据库服务
+  mysql:
+    image: mysql:8.0
+    container_name: lookapp-mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: lookapp
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  # 2. Redis 缓存服务
+  redis:
+    image: redis:alpine
+    container_name: lookapp-redis
+    restart: always
+    ports:
+      - "6379:6379"
+
+  # 3. Node.js 后端 API 服务
+  backend:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: lookapp-backend
+    restart: always
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_HOST=mysql
+      - DB_PORT=3306
+      - DB_USER=root
+      - DB_PASSWORD=rootpassword
+      - DB_NAME=lookapp
+      - REDIS_URL=redis://redis:6379
+      - PORT=8080
+    depends_on:
+      - mysql
+      - redis
+
+  # 4. React 前端 Web 管理台服务
+  frontend:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    container_name: lookapp-frontend
+    restart: always
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+volumes:
+  mysql_data:
